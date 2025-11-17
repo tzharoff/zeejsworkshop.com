@@ -1,0 +1,68 @@
+<!-- save as public/zeej.svg -->
+<svg
+  width="512"
+  height="512"
+  viewBox="0 0 512 512"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <defs>
+    <linearGradient id="zw-body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18C3E0" />
+      <stop offset="100%" stop-color="#FF4F9A" />
+    </linearGradient>
+    <linearGradient id="zw-bed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F49B21" />
+      <stop offset="100%" stop-color="#F6DF39" />
+    </linearGradient>
+  </defs>
+
+  <!-- background circle -->
+  <circle cx="256" cy="256" r="248" fill="#0B0512" />
+
+  <!-- printer body -->
+  <rect
+    x="96"
+    y="96"
+    width="320"
+    height="260"
+    rx="40"
+    fill="#0E0A17"
+    stroke="url(#zw-body)"
+    stroke-width="16"
+  />
+
+  <!-- inner frame -->
+  <rect
+    x="120"
+    y="120"
+    width="272"
+    height="200"
+    rx="24"
+    fill="#101022"
+    stroke="#FF4F9A"
+    stroke-width="10"
+  />
+
+  <!-- status light -->
+  <circle cx="368" cy="120" r="10" fill="#F49B21" />
+
+  <!-- print bed -->
+  <rect
+    x="140"
+    y="292"
+    width="232"
+    height="30"
+    rx="12"
+    fill="url(#zw-bed)"
+  />
+
+  <!-- stylized Z on the bed -->
+  <path
+    d="M186 270 L314 270 L260 214 L326 214 L326 194 L196 194 L250 250 L186 250 Z"
+    fill="#18C3E0"
+  />
+
+  <!-- simple nozzle / gantry -->
+  <rect x="230" y="140" width="52" height="20" rx="6" fill="#18C3E0" />
+  <rect x="246" y="160" width="20" height="32" rx="6" fill="#18C3E0" />
+</svg>
